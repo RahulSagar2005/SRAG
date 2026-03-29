@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langchain-core
+langchain-text-splitters
+langgraph
+pydantic
+python-dotenv
+faiss-cpu
+sentence-transformers
+pypdf
+typing-extensions
